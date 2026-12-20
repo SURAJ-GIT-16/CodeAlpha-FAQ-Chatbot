@@ -36,7 +36,7 @@ The project also includes a simple interactive web interface developed using Str
 ## 📂 Project Structure
 
 ```text
-CodeAlpha_FAQ_Chatbot/
+CodeAlpha-FAQ-Chatbot/
 │
 ├── chatbot.py
 │   Main chatbot logic and FAQ database
